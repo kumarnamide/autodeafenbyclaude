@@ -1,0 +1,54 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "yourname.auto-deafen",
+	"name": "Auto Deafen",
+	"developer": "yourname",
+	"description": "Automatically deafens you on Discord when you pass a chosen percentage in a level, and undeafens when you die, quit or complete.",
+	"settings": {
+		"percent": {
+			"type": "int",
+			"name": "Deafen at %",
+			"description": "Level percentage at which to trigger your Discord deafen keybind.",
+			"default": 50,
+			"min": 1,
+			"max": 100,
+			"control": { "slider": true }
+		},
+		"key": {
+			"type": "string",
+			"name": "Key",
+			"description": "Single letter/number (e.g. <cy>D</c>) or function key (e.g. <cy>F9</c>). Must match your Discord Deafen keybind.",
+			"default": "F9"
+		},
+		"use-ctrl": {
+			"type": "bool",
+			"name": "Hold Ctrl",
+			"default": false
+		},
+		"use-shift": {
+			"type": "bool",
+			"name": "Hold Shift",
+			"default": false
+		},
+		"use-alt": {
+			"type": "bool",
+			"name": "Hold Alt",
+			"default": false
+		},
+		"ignore-practice": {
+			"type": "bool",
+			"name": "Ignore Practice Mode",
+			"description": "Don't auto deafen while in practice mode.",
+			"default": false
+		},
+		"undeafen-on-complete": {
+			"type": "bool",
+			"name": "Undeafen on Level Complete",
+			"default": true
+		}
+	}
+}
